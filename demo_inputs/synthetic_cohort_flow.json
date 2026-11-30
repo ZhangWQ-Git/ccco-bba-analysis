@@ -1,0 +1,10 @@
+{
+  "source_records": 430,
+  "source_person_groups": 419,
+  "quality_eligible": 419,
+  "medication_positive_excluded": 13,
+  "malignancy_additional_excluded": 6,
+  "included_patients": 400,
+  "men": 200,
+  "women": 200
+}
