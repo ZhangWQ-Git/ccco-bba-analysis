@@ -1,0 +1,21 @@
+# Allow-list the intended release content only.
+/*
+!/.gitignore
+!/README.md
+!/DATA_DICTIONARY.md
+!/requirements.txt
+!/run_analysis.py
+!/generate_demo.py
+!/analysis/
+/analysis/*
+!/analysis/analysis_paths.py
+!/analysis/model_families.py
+!/analysis/run_final_models.py
+!/analysis/association_methods.py
+!/analysis/run_final_associations.py
+!/analysis/quartile_display.py
+!/analysis/prepare_figures.py
+!/demo_inputs/
+/demo_inputs/*
+!/demo_inputs/synthetic_analysis.csv
+!/demo_inputs/synthetic_cohort_flow.json
